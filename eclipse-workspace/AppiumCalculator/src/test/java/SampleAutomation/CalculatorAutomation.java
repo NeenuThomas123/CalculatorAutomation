@@ -1,4 +1,4 @@
-package SampleCalcualtor;
+package SampleAutomation;
 
 import java.net.MalformedURLException;
 import java.net.URL;
